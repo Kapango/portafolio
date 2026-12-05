@@ -42,7 +42,7 @@ const PROYECTOS = [
     },
     herramientas: ['Illustrator', 'Photoshop', 'InDesign', 'Premiere Pro'],
     portada: portada('banco-de-sangre'),
-    imagenes: img('banco-de-sangre', 27),
+    imagenes: img('banco-de-sangre', 25),
     videos: [
       'https://www.instagram.com/reel/DK4e8HOOgVo/',
       'https://www.instagram.com/reel/DHOU9JPsuM4/',
@@ -162,7 +162,7 @@ const PROYECTOS = [
     },
     herramientas: [{ es: 'Diseño de interfaz', en: 'Interface design' }, { es: 'IA conversacional', en: 'Conversational AI' }],
     portada: portada('gentili'),
-    imagenes: img('gentili', 10),
+    imagenes: img('gentili', 8),
     videos: [],
     enlaces: [{ texto: { es: 'Ver proyecto', en: 'View project' }, url: 'https://bibliotecadigital.usb.edu.co/entities/publication/4f4f55af-e9a5-4e7c-8dcf-2b6175dbfa84' }]
   },

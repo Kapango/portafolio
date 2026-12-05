@@ -1686,3 +1686,28 @@ body { font-optical-sizing: auto; font-weight: 400; }
 @media (prefers-reduced-motion: reduce) {
   .panel__boton, .panel__img img { transition: none; }
 }
+
+/* =========================================================
+   NOTAS ADHESIVAS EN PANTALLAS PEQUEÑAS
+   En tablet y celular la nota de contacto deja de flotar encima
+   del titular: baja al final del bloque, inclinada, sin tapar nada.
+   ========================================================= */
+.nav__menu a { white-space: nowrap; }
+
+@media (max-width: 960px) {
+  .nota--contacto {
+    position: relative;
+    top: auto;
+    right: auto;
+    display: block;
+    width: fit-content;
+    max-width: 85%;
+    margin: 34px 6px 0 auto;
+    font-size: 1.1rem;
+  }
+  .script--contacto { font-size: clamp(3rem, 15vw, 6.5rem); margin-left: .6em; }
+}
+@media (max-width: 640px) {
+  .nota--portada { max-width: calc(100% - 16px); font-size: 1.05rem; padding: 12px 16px 10px; }
+  .script--contacto { margin-left: .3em; }
+}

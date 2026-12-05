@@ -112,6 +112,7 @@ const TEXTOS = {
     'contacto.modalidadV': 'Remoto, híbrido o presencial',
     'contacto.area': 'Área',
     'contacto.areaV': 'Diseño gráfico y multimedia',
+    'contacto.cv': 'Hoja de vida',
     'contacto.nota': '¡Gracias por pasar<br>por aquí! ✿',
 
     'pie.fluye': 'Diseño que fluye',
@@ -229,6 +230,7 @@ const TEXTOS = {
     'contacto.modalidadV': 'Remote, hybrid or on-site',
     'contacto.area': 'Field',
     'contacto.areaV': 'Graphic and multimedia design',
+    'contacto.cv': 'Résumé',
     'contacto.nota': 'Thanks for<br>stopping by! ✿',
 
     'pie.fluye': 'Design that flows',
