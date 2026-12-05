@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karina Pantoja · Diseñadora Gráfica y Multimedia</title>
+  <meta name="description" content="Portafolio de Karina Pantoja González, diseñadora gráfica y multimedia en Cali, Colombia. Branding, contenido para redes, motion 3D y diseño editorial.">
+  <meta name="theme-color" content="#FFFDF6">
+  <link rel="alternate" hreflang="es" href="https://kapango.github.io/portafolio/">
+  <link rel="alternate" hreflang="en" href="https://kapango.github.io/portafolio/?lang=en">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Garet y Mocka se cargan desde assets/fonts (ver README). Outfit y Fredoka son el respaldo. -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fredoka:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- Favicon: isotipo K -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="cargando">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="isotipo" viewBox="0 0 738 884">
+        <path fill="currentColor" d="M104.6 563.4C45.1 379.8 1.1 242.5 1.6 242.0C2.7 240.9 154.9 155.0 155.7 155.0C156.0 155.0 156.0 155.7 155.6 156.5C151.5 167.2 146.2 244.6 147.3 278.5C149.9 359.0 182.5 456.6 241.3 559.1C281.2 628.9 317.1 681.1 372.8 750.4C385.1 765.7 394.8 778.6 394.3 779.0C393.6 779.7 209.1 884.0 208.7 884.0C208.6 884.0 161.8 739.7 104.6 563.4ZM549.5 668.4C444.0 659.8 355.4 621.5 293.5 557.9C261.1 524.6 231.1 474.8 218.5 433.7C217.0 428.8 216.0 424.7 216.2 424.6C216.3 424.4 221.2 422.6 227.0 420.5C293.1 396.8 341.3 368.9 380.8 331.5C426.3 288.4 444.6 234.3 432.9 177.5C421.8 124.1 392.4 77.5 353.0 51.3C329.0 35.2 287.7 22.0 261.8 22.0C255.1 22.0 256.5 20.9 266.5 18.2C366.4 -8.2 469.4 -3.4 526.4 30.4C563.1 52.2 590.6 91.1 597.4 130.9C601.7 155.9 597.8 194.0 588.3 220.5C576.3 253.8 553.2 289.1 523.1 320.3C490.2 354.3 441.9 389.0 395.2 412.4C361.6 429.2 310.7 448.4 271.5 459.0C267.1 460.1 262.9 461.3 262.2 461.5C261.3 461.8 261.8 464.1 264.0 470.1C277.2 506.3 309.9 525.5 364.0 528.9C448.6 534.1 568.5 491.2 659.9 423.0C666.7 418.0 672.7 413.7 673.4 413.4C675.0 412.8 738.1 645.2 736.6 646.1C735.1 647.0 699.6 655.5 687.0 657.9C670.5 661.2 646.8 664.8 631.0 666.6C617.1 668.1 561.5 669.3 549.5 668.4Z"/>
+      </symbol>
+      <filter id="grano" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="4" result="ruido"/>
+        <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="mascara"/>
+        <feComposite in="SourceGraphic" in2="mascara" operator="in"/>
+      </filter>
+      <symbol id="destello" viewBox="0 0 100 100">
+        <path fill="currentColor" d="M50 0C53 30 70 47 100 50C70 53 53 70 50 100C47 70 30 53 0 50C30 47 47 30 50 0Z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Mancha de color granulada (fondo) -->
+  <div class="aura" aria-hidden="true"><span></span><span></span></div>
+
+  <!-- ============ NAVEGACIÓN: pestaña que cuelga del borde ============ -->
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__logo" aria-label="Inicio" data-i18n-attr="aria-label:nav.inicio">
+      <svg aria-hidden="true"><use href="#isotipo"/></svg>
+    </a>
+    <nav class="nav__menu" id="menu" aria-label="Principal" data-i18n-attr="aria-label:nav.principal">
+      <a href="#sobre-mi" data-i18n="nav.sobre">Sobre mí</a>
+      <a href="#experiencia" data-i18n="nav.experiencia">Experiencia</a>
+      <a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a>
+      <a href="#contacto" class="nav__cta" data-i18n="nav.hablemos">Hablemos</a>
+    </nav>
+    <!-- Selector de idioma -->
+    <div class="idioma" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.idioma">
+      <button type="button" class="idioma__opcion" data-lang="es" aria-pressed="true" lang="es">ES</button>
+      <button type="button" class="idioma__opcion" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Cinta azul que fluye por toda la página (se dibuja al bajar) -->
+    <svg class="cinta" id="cinta" aria-hidden="true" preserveAspectRatio="none">
+      <path class="cinta__brillo" id="cintaBrillo"/>
+      <path class="cinta__linea" id="cintaLinea"/>
+    </svg>
+
+    <!-- ============ PORTADA ============ -->
+    <section class="portada" id="inicio">
+      <div class="contenedor portada__caja">
+
+        <p class="portada__hola">
+          <span class="portada__k"><svg aria-hidden="true"><use href="#isotipo"/></svg></span>
+          Karina Pantoja González
+        </p>
+
+        <h1 class="logo" aria-label="Portafolio — soy kapango">
+          <span class="logo__porta" aria-hidden="true">PORTA<span class="seleccion"><i></i><i></i><i></i><i></i><i></i><i></i><svg class="seleccion__cursor" viewBox="0 0 40 44"><path d="M3 3 L36 18 L21 22 L14 40 Z"/></svg></span></span>
+          <span class="logo__folio" aria-hidden="true"><svg viewBox="-1 -1 851 242"><path fill="currentColor" fill-rule="evenodd" d="M40.7 239.5C40.0 239.2 39.1 239.0 38.7 239.0C37.5 239.0 33.9 237.9 31.3 236.8C17.0 230.6 7.5 215.7 5.8 197.1C5.6 194.0 5.6 186.1 5.8 182.9C6.4 176.6 8.6 166.9 10.6 162.2C15.2 151.0 19.5 144.5 27.5 136.5C36.1 127.9 45.1 122.0 59.3 115.5L62.1 114.3L61.9 108.9C61.6 103.4 61.6 102.3 61.0 95.7C60.8 93.6 60.6 90.8 60.5 89.5C60.3 87.3 60.1 84.8 59.3 77.0C58.4 67.3 56.1 50.7 54.6 42.9C54.2 40.8 53.6 39.9 52.7 40.1C52.4 40.2 50.9 40.5 49.3 40.7C44.0 41.4 35.1 43.3 30.9 44.6C26.4 46.1 24.7 46.7 19.0 49.0C17.1 49.7 15.5 50.3 15.5 50.3C15.3 50.3 8.8 37.0 3.6 25.8C2.1 22.7 0.7 19.9 0.5 19.6C-0.7 18.4 -0.2 18.1 7.5 14.9C9.7 14.0 12.5 12.9 13.8 12.5C15.1 12.1 16.6 11.6 17.2 11.4C21.1 10.0 29.6 7.8 35.5 6.7C37.5 6.3 39.9 5.8 40.8 5.7C53.0 3.3 80.3 2.1 101.2 3.0C106.1 3.2 112.1 3.4 114.5 3.5C116.9 3.6 122.7 3.9 127.5 4.2C132.3 4.4 136.4 4.6 136.7 4.6C136.9 4.6 142.6 4.8 149.3 5.0C162.1 5.4 173.9 5.2 184.3 4.2C192.2 3.5 205.7 1.1 206.4 0.4C206.6 0.2 207.2 0.0 207.7 0.0C208.5 0.0 208.6 0.2 209.1 2.1C209.4 3.2 210.0 5.5 210.5 7.2C210.9 8.8 211.8 12.3 212.5 14.8C213.2 17.4 214.1 20.8 214.5 22.3C217.5 33.4 217.7 34.4 217.3 34.7C216.8 35.0 209.9 36.6 205.5 37.5C198.3 38.8 190.6 39.8 180.3 40.5C169.0 41.4 144.4 41.1 124.3 40.0C111.9 39.3 103.5 38.9 97.3 38.9L90.8 38.8L90.9 40.5C90.9 41.4 91.2 43.4 91.5 45.0C91.9 47.7 92.4 51.0 93.5 59.3C94.5 67.0 96.0 81.7 96.5 88.8C96.6 89.7 96.8 92.4 97.0 94.9C97.2 97.5 97.4 100.4 97.5 101.4C97.6 104.6 97.5 104.6 104.0 103.5C109.3 102.6 119.2 101.5 126.5 101.0C140.8 100.0 166.2 99.8 167.1 100.6C167.5 101.0 167.4 109.0 166.9 122.7C166.6 129.0 166.5 134.4 166.6 134.6C167.1 135.9 166.3 135.9 155.2 135.9C140.5 135.9 127.1 136.6 118.2 137.7C112.0 138.5 107.7 139.1 105.3 139.5C104.0 139.8 102.1 140.1 101.3 140.2C100.4 140.3 99.6 140.6 99.4 140.8C99.2 141.0 99.0 145.1 98.9 149.9C98.4 167.4 97.6 179.5 96.3 186.2C95.3 192.1 94.3 196.4 93.6 198.0C93.4 198.5 93.1 199.3 93.0 199.8C92.0 203.4 88.4 211.2 85.6 215.7C78.1 227.5 67.6 235.6 56.0 238.4C54.4 238.8 52.5 239.3 51.7 239.5C49.7 240.1 42.3 240.1 40.7 239.5ZM295.3 239.6C294.5 239.5 292.6 239.2 291.0 239.0C268.8 236.7 248.2 225.7 233.9 208.6C226.4 199.6 219.5 187.9 215.8 177.5C207.8 155.5 205.3 135.3 207.7 111.5C208.1 107.9 208.4 104.8 208.5 104.6C208.6 104.5 208.8 103.3 209.0 102.0C210.2 93.4 214.5 78.7 217.9 71.1C218.3 70.1 219.1 68.4 219.5 67.2C221.3 63.1 225.0 56.1 227.9 51.7C240.3 32.5 256.0 19.4 275.5 11.9C277.1 11.3 279.3 10.6 283.2 9.5C292.3 6.9 304.5 5.8 316.5 6.7C344.9 8.7 371.0 24.2 388.0 49.2C394.3 58.4 400.1 70.2 403.3 80.3C403.7 81.5 404.2 83.0 404.3 83.6C405.5 87.1 407.2 94.3 408.3 100.5C411.0 115.3 411.1 134.0 408.5 149.2C402.3 185.5 382.3 214.6 354.1 228.7C347.3 232.0 345.7 232.7 337.5 235.3C333.3 236.7 324.3 238.5 319.1 239.0C317.5 239.2 315.4 239.5 314.5 239.6C312.4 240.0 297.4 240.0 295.3 239.6ZM558.2 239.6C557.2 239.5 554.8 239.2 552.7 239.0C548.3 238.6 543.4 238.0 537.8 237.0C535.6 236.6 533.0 236.2 532.0 236.0C531.0 235.8 528.7 235.4 527.0 235.0C525.3 234.6 523.2 234.2 522.3 234.0C521.5 233.9 519.8 233.5 518.5 233.2C517.2 232.9 515.1 232.4 513.8 232.2C512.6 231.9 510.4 231.5 509.2 231.2C505.1 230.3 500.6 229.3 498.8 229.0C497.9 228.8 495.5 228.4 493.5 228.0C479.8 225.5 468.2 225.5 459.7 227.8C456.1 228.8 452.7 230.2 449.6 232.1C448.7 232.6 447.7 233.0 447.3 233.0C446.7 233.0 425.1 207.5 424.8 206.3C424.7 206.0 425.0 205.3 425.5 204.8C428.3 201.4 430.9 196.1 434.5 186.3C436.5 180.9 439.5 169.1 441.5 158.7C441.8 157.1 442.2 155.2 442.3 154.3C442.6 152.9 443.3 148.6 444.5 141.0C445.0 138.0 445.4 134.5 446.5 125.8C447.0 122.0 447.3 118.1 448.0 110.7C448.4 106.2 449.6 89.4 449.6 87.2C449.7 86.2 449.8 82.1 450.0 78.0C450.9 57.5 450.1 32.3 448.0 12.2C447.8 10.0 447.7 8.5 447.9 8.3C448.3 7.9 451.9 7.3 458.5 6.5C460.9 6.2 464.3 5.8 466.0 5.5C467.7 5.3 471.1 4.8 473.5 4.5C475.9 4.2 478.9 3.8 480.1 3.6C481.4 3.5 482.5 3.4 482.6 3.5C483.4 4.0 484.8 19.9 485.5 36.5C486.3 55.1 485.9 85.3 484.5 103.2C484.4 104.1 484.3 106.1 484.2 107.7C483.8 113.1 483.0 121.9 482.5 126.2C481.3 136.5 479.9 147.0 479.3 150.2C479.2 151.1 478.8 153.3 478.5 155.2C476.9 165.0 474.3 176.9 472.0 185.5C470.9 189.5 470.9 189.7 471.4 190.0C471.6 190.2 473.9 190.3 476.5 190.3C483.4 190.3 491.6 191.2 500.7 192.8C505.5 193.7 507.1 194.0 515.8 195.9C518.0 196.4 520.4 196.9 521.2 197.0C521.9 197.2 523.9 197.6 525.5 198.0C538.3 200.7 549.1 202.6 555.0 203.1C556.0 203.2 557.7 203.4 558.8 203.5C562.3 203.9 575.0 203.8 578.8 203.4C583.1 202.9 588.1 201.9 591.7 200.9C593.0 200.6 594.6 200.1 595.2 200.0C601.3 198.4 611.3 193.5 618.6 188.6C620.5 187.4 622.2 186.3 622.5 186.3C622.8 186.3 623.4 186.9 623.9 187.6C624.4 188.3 625.3 189.6 626.0 190.5C626.7 191.4 628.5 193.9 630.0 196.0C633.3 200.6 634.7 202.5 637.8 206.8C639.1 208.6 640.9 211.0 641.8 212.2C642.6 213.3 643.3 214.5 643.3 214.8C643.3 215.1 641.6 216.5 639.4 217.9C621.4 230.0 602.7 237.0 583.0 239.0C581.3 239.2 578.9 239.5 577.8 239.6C575.3 240.0 560.4 240.0 558.2 239.6ZM732.5 239.5C731.0 239.2 728.1 238.8 726.0 238.5C720.8 237.7 718.5 237.2 712.3 235.4C702.7 232.4 692.5 227.0 684.4 220.3C679.9 216.7 672.4 208.9 669.0 204.3C662.1 195.1 656.0 183.3 652.6 172.7C652.2 171.5 651.8 170.1 651.6 169.7C651.4 169.2 651.1 168.4 651.0 167.8C650.9 167.3 650.4 165.6 650.0 164.2C649.2 161.3 649.2 161.1 647.9 154.7C644.5 137.4 644.5 119.1 648.0 99.0C649.9 88.1 654.1 75.3 659.5 64.2C665.6 51.6 672.4 41.9 681.9 32.6C695.3 19.4 711.1 11.1 729.2 7.8C739.0 6.0 753.2 6.0 763.5 7.7C784.6 11.2 804.2 22.5 819.2 39.7C829.9 52.0 838.8 69.1 843.5 86.0C843.8 87.2 844.3 88.8 844.5 89.7C845.9 94.7 848.0 106.4 848.0 109.1C848.0 109.9 848.2 111.6 848.5 112.8C849.1 115.5 849.2 133.6 848.6 136.5C848.5 137.4 848.2 139.5 848.0 141.2C844.3 176.5 827.6 206.0 801.3 223.6C790.1 231.1 775.2 236.7 761.3 238.5C759.0 238.8 756.3 239.2 755.2 239.4C752.0 240.0 735.7 240.0 732.5 239.5ZM50.3 201.7C54.4 198.9 58.5 191.7 60.3 183.8C61.8 177.2 63.6 155.1 62.7 154.5C61.9 154.0 54.6 159.6 51.8 162.9C45.8 169.8 43.1 175.6 41.8 184.3C40.8 190.9 41.7 198.2 44.0 202.1C45.3 204.3 46.6 204.3 50.3 201.7ZM315.9 203.1C341.6 199.7 360.2 184.2 369.1 159.0C372.5 149.3 374.7 136.2 374.7 125.8C374.7 117.3 373.1 105.7 370.9 97.7C370.6 96.3 370.1 94.7 370.0 94.2C369.6 92.7 368.8 90.4 368.0 88.3C367.6 87.3 367.1 86.0 366.9 85.5C366.7 85.0 365.6 82.4 364.3 79.8C354.2 59.1 338.3 46.2 318.7 43.0C315.3 42.4 303.9 42.2 300.7 42.7C280.6 45.4 265.1 57.0 254.6 77.0C250.5 84.6 248.1 91.2 245.6 101.8C245.1 103.8 244.4 107.8 243.7 112.5C242.6 119.8 242.5 131.5 243.3 138.8C244.3 146.7 244.3 146.9 245.9 153.5C248.1 162.8 251.8 171.6 256.6 178.8C269.6 198.3 289.8 206.6 315.9 203.1ZM754.7 203.2C759.1 202.5 764.7 201.3 766.6 200.5C767.2 200.2 767.9 200.0 768.1 200.0C768.7 200.0 772.9 198.2 775.6 196.9C781.6 193.9 785.8 190.9 790.7 186.0C796.8 180.0 800.6 174.5 804.3 166.9C805.7 164.0 805.9 163.3 807.7 158.3C813.6 141.8 814.6 120.6 810.5 101.8C809.6 98.2 807.5 90.7 806.5 88.3C801.4 75.4 795.7 66.3 787.9 58.8C779.7 50.8 772.1 46.6 760.8 43.7C753.4 41.8 739.8 41.9 732.3 44.0C721.4 46.9 714.1 51.2 706.1 59.1C698.8 66.5 692.9 75.7 689.0 85.7C688.4 87.2 687.7 89.0 687.5 89.7C687.0 90.9 685.5 96.2 684.5 99.8C683.3 104.6 682.6 109.2 681.7 116.9C681.5 118.6 681.3 123.4 681.3 127.4C681.4 165.1 697.8 193.1 724.5 201.3C732.6 203.8 744.9 204.5 754.7 203.2ZM535.3 162.1C535.0 162.0 534.7 161.8 534.6 161.6C534.6 161.3 534.6 153.4 534.7 143.8L534.8 126.5L543.9 126.3C551.5 126.2 553.1 126.1 553.3 125.7C553.5 125.4 553.7 120.7 553.7 114.8C553.7 109.1 553.8 100.5 554.0 95.7C554.2 90.8 554.4 84.4 554.5 81.3C554.6 78.3 554.8 73.2 555.0 70.0C555.2 66.8 555.4 62.7 555.5 61.0C555.6 59.3 555.8 56.3 556.0 54.5C556.2 52.7 556.5 49.2 556.7 46.7C557.0 43.1 557.0 42.2 556.7 42.0C556.2 41.7 550.8 41.4 545.3 41.3C543.0 41.3 539.6 41.2 537.7 41.1L534.2 40.8L534.2 38.5C534.2 35.8 534.6 21.1 534.9 11.7C535.0 8.2 535.2 5.3 535.3 5.2C535.4 5.1 539.2 5.2 543.7 5.3C552.8 5.7 584.9 6.7 585.7 6.6C585.9 6.6 593.3 6.8 602.1 7.0C617.7 7.4 618.0 7.5 618.1 8.1C618.2 8.5 618.3 16.4 618.3 25.6C618.3 40.3 618.3 42.3 617.8 42.8C617.2 43.4 616.9 43.4 604.2 43.0C598.9 42.8 594.2 42.7 593.8 42.8C593.4 42.9 593.0 43.3 592.9 43.8C592.6 44.8 591.4 61.6 591.4 64.7C591.3 65.9 591.1 71.6 590.8 77.5C590.6 83.4 590.4 90.1 590.3 92.5C590.3 94.9 590.2 101.1 590.0 106.3C589.8 111.6 589.7 118.1 589.7 120.9C589.7 125.8 589.7 125.9 590.4 126.1C590.8 126.2 595.6 126.3 601.0 126.3L610.9 126.3L611.1 127.1C611.2 127.5 611.3 135.4 611.3 144.6C611.3 159.3 611.3 161.3 610.8 161.8C610.3 162.3 606.5 162.3 573.1 162.3C552.6 162.3 535.6 162.2 535.3 162.1Z"/></svg></span>
+          <span class="logo__tag" aria-hidden="true" data-i18n="portada.tag">Soy kapango</span>
+        </h1>
+
+        <p class="portada__verbos">
+          <span data-i18n="portada.v1">Imagino</span><b aria-hidden="true">·</b><span data-i18n="portada.v2">Ideo</span><b aria-hidden="true">·</b><span data-i18n="portada.v3">Diseño</span><b aria-hidden="true">·</b><span data-i18n="portada.v4">Creo</span>
+        </p>
+
+        <ul class="portada__roles" aria-label="Lo que hago" data-i18n-attr="aria-label:portada.roles">
+          <li data-i18n="portada.r1">Diseñadora de medios digitales</li>
+          <li data-i18n="portada.r2">Ingeniera Multimedia</li>
+          <li data-i18n="portada.r3">Branding</li>
+        </ul>
+
+        <a href="#proyectos" class="boton"><b data-i18n="portada.boton">Ver proyectos</b> <span aria-hidden="true">↓</span></a>
+
+        <!-- Formas geométricas alrededor del logo -->
+        <svg class="adorno adorno--flecha" viewBox="0 0 190 80" aria-hidden="true"><circle class="naranja" cx="150" cy="40" r="40" filter="url(#grano)"/><circle class="trazo" cx="24" cy="40" r="16"/><path class="trazo" d="M40 40 H138 M116 20 L140 40 L116 60"/></svg>
+        <span class="adorno adorno--medias" aria-hidden="true"><i></i><i></i></span>
+        <span class="adorno adorno--esferas" aria-hidden="true"><i></i><i></i></span>
+        <span class="adorno adorno--esfera-azul" aria-hidden="true"></span>
+        <p class="adorno adorno--vertical" aria-hidden="true" data-i18n="portada.vertical">Portafolio · Karina Pantoja · 2026</p>
+        <span class="adorno adorno--triangulos" aria-hidden="true"><i></i><i></i></span>
+
+        <div class="nota nota--portada" aria-hidden="true">
+          <p data-i18n-html="portada.nota">Psst… desliza,<br>hay proyectos lindos abajo</p>
+        </div>
+      </div>
+    </section>
+    <!-- ============ CINTAS EN MOVIMIENTO (marquesina infinita) ============ -->
+    <div class="cruce" aria-hidden="true">
+      <div class="marquesina marquesina--oceano" style="--vel: 40s">
+        <div class="marquesina__pista"><div class="marquesina__grupo"><span data-i18n="cinta.1">Branding</span><svg class="marquesina__astro"><use href="#destello"/></svg><span class="script" data-i18n="cinta.2">Contenido para redes</span><svg class="marquesina__astro"><use href="#destello"/></svg><span data-i18n="cinta.3">Motion 3D</span><svg class="marquesina__astro"><use href="#destello"/></svg><span class="script" data-i18n="cinta.4">Diseño editorial</span><svg class="marquesina__astro"><use href="#destello"/></svg><span data-i18n="cinta.5">Fotografía</span><svg class="marquesina__astro"><use href="#destello"/></svg><span class="script" data-i18n="cinta.6">IA creativa</span><svg class="marquesina__astro"><use href="#destello"/></svg></div></div>
+      </div>
+      <div class="marquesina marquesina--cielo marquesina--reversa" style="--vel: 48s">
+        <div class="marquesina__pista"><div class="marquesina__grupo"><span data-i18n="cinta.7">Disponible para proyectos</span><svg class="marquesina__astro"><use href="#destello"/></svg><span class="script" data-i18n="cinta.8">Cali, Colombia</span><svg class="marquesina__astro"><use href="#destello"/></svg><span data-i18n="cinta.9">Remoto · híbrido · presencial</span><svg class="marquesina__astro"><use href="#destello"/></svg><span class="script" data-i18n="cinta.10">Con cariño y detalle</span><svg class="marquesina__astro"><use href="#destello"/></svg></div></div>
+      </div>
+    </div>
+
+
+    <!-- ============ SOBRE MÍ: tarjetas tipo app ============ -->
+    <section class="seccion" id="sobre-mi">
+      <div class="contenedor tablero revelar">
+
+        <div class="tablero__panel tablero__panel--cielo">
+          <div class="tablero__cabeza">
+            <p class="script" data-i18n="sobre.titulo">Sobre mí</p>
+            <span class="tres-puntos" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <ul class="fichas">
+            <li><b>2026</b><span data-i18n="sobre.ficha1">Ingeniera Multimedia</span></li>
+            <li class="fichas__k"><svg aria-hidden="true"><use href="#isotipo"/></svg></li>
+            <li><b>B1</b><span data-i18n="sobre.ficha2">Inglés</span></li>
+          </ul>
+
+          <p class="tablero__texto" data-i18n="sobre.texto">Soy Ingeniera Multimedia de la Universidad de San Buenaventura Cali. Hoy trabajo de forma remota con un equipo de marketing en Houston (EE.UU.), creando campañas para un grupo de restaurantes. Antes lideré el rediseño de marca del Banco de Sangre de la Fundación Valle del Lili.</p>
+
+          <div class="tablero__fila">
+            <p class="mini" data-i18n="sobre.asi">Así trabajo</p>
+            <ul class="pastillas">
+              <li data-i18n="sobre.p1">Curiosa</li><li data-i18n="sobre.p2">Proactiva</li><li data-i18n="sobre.p3">Creativa</li><li data-i18n="sobre.p4">Aprendo rápido</li><li data-i18n="sobre.p5">En equipo</li><li data-i18n="sobre.p6">Me adapto</li>
+            </ul>
+          </div>
+
+          <!-- Sticker: tiburón ballena -->
+          <svg class="sticker" viewBox="0 0 180 110" aria-hidden="true">
+            <g class="sticker__borde">
+              <path d="M18 58 C 26 26, 98 14, 132 40 L 160 18 C 166 15, 170 20, 166 26 L 152 56 L 168 84 C 171 90, 165 94, 159 90 L 132 70 C 100 96, 28 92, 18 58 Z"/>
+              <path d="M70 26 C 74 10, 92 6, 96 20 Z"/>
+            </g>
+            <path class="sticker__cuerpo" d="M18 58 C 26 26, 98 14, 132 40 L 160 18 C 166 15, 170 20, 166 26 L 152 56 L 168 84 C 171 90, 165 94, 159 90 L 132 70 C 100 96, 28 92, 18 58 Z"/>
+            <path class="sticker__cuerpo" d="M70 26 C 74 10, 92 6, 96 20 Z"/>
+            <path class="sticker__panza" d="M22 64 C 40 84, 96 86, 128 66 C 100 74, 50 76, 22 64 Z"/>
+            <g class="sticker__manchas"><circle cx="62" cy="40" r="3.4"/><circle cx="78" cy="34" r="2.6"/><circle cx="92" cy="42" r="3.2"/><circle cx="106" cy="38" r="2.4"/><circle cx="72" cy="50" r="2.4"/><circle cx="88" cy="54" r="2.8"/><circle cx="112" cy="52" r="2.6"/><circle cx="50" cy="48" r="2.2"/></g>
+            <circle class="sticker__ojo" cx="36" cy="52" r="3.6"/>
+            <path class="sticker__sonrisa" d="M26 64 Q 34 70, 44 66"/>
+            <circle class="sticker__mejilla" cx="46" cy="60" r="4"/>
+          </svg>
+        </div>
+
+        <div class="tablero__panel tablero__panel--mantequilla">
+          <div class="tablero__cita">
+            <span class="comillas" aria-hidden="true">”</span>
+            <p data-i18n-html="sobre.cita">Si el proyecto lo pide, <em>aprendo</em> la herramienta.</p>
+          </div>
+
+          <div class="plataformas">
+            <p class="mini" data-i18n="sobre.plataformas">Plataformas que uso</p>
+            <div class="plataformas__grupo"><b data-i18n="sobre.g1">Diseño</b><span>Photoshop · Illustrator · InDesign · Figma · Canva</span></div>
+            <div class="plataformas__grupo"><b data-i18n="sobre.g2">Video, motion y 3D</b><span>After Effects · Premiere Pro · Blender · Animate · CapCut</span></div>
+            <div class="plataformas__grupo"><b data-i18n="sobre.g3">IA creativa</b><span>ChatGPT · Magnific · Google Flow · Nano Banana · prompting</span></div>
+            <div class="plataformas__grupo"><b data-i18n="sobre.g4">Web e interactivo</b><span>HTML · CSS · JavaScript · Genially</span></div>
+          </div>
+
+          <p class="tablero__hora"><span>&gt;</span> <b data-i18n="sobre.lugar">Cali, Colombia</b> <small data-i18n="sobre.modalidad">Remoto · híbrido · presencial</small></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA: carpeta ============ -->
+    <section class="seccion" id="experiencia">
+      <div class="contenedor carpeta revelar">
+        <p class="contorno" aria-hidden="true" data-i18n="exp.contorno">trayectoria</p>
+
+        <div class="carpeta__pestana">
+          <span class="carpeta__abrir" data-i18n="exp.abrir">Abrir</span>
+          <span data-i18n="exp.pestana">02 · Experiencia</span>
+        </div>
+
+        <div class="carpeta__cuerpo">
+          <div class="carpeta__cabeza">
+            <h2><span data-i18n="exp.titulo">Lo que he</span> <span class="pildora" data-i18n="exp.hecho">hecho</span></h2>
+            <p class="carpeta__intro"><i aria-hidden="true"></i> <span data-i18n="exp.intro">Mi recorrido hasta hoy, paso a paso.</span></p>
+          </div>
+
+          <ol class="recorrido">
+            <li class="recorrido__item recorrido__item--ahora">
+              <span class="recorrido__ano" data-i18n="exp.a1">2026 — hoy</span>
+              <div>
+                <h3 data-i18n="exp.t1">Diseñadora gráfica, marketing y contenido</h3>
+                <p data-i18n="exp.d1">606 Marketing Agency · remoto · Landmark Hospitality Group, Houston</p>
+              </div>
+              <span class="burbuja" aria-label="Trabajo actual" data-i18n-attr="aria-label:exp.ahora"><i></i><i></i><i></i></span>
+            </li>
+            <li class="recorrido__item">
+              <span class="recorrido__ano">2026</span>
+              <div>
+                <h3 data-i18n="exp.t2">Ingeniera Multimedia</h3>
+                <p data-i18n="exp.d2">Universidad de San Buenaventura Cali · proyecto de grado: Gentili</p>
+              </div>
+            </li>
+            <li class="recorrido__item">
+              <span class="recorrido__ano">2024 — 25</span>
+              <div>
+                <h3 data-i18n="exp.t3">Diseñadora multimedia, práctica</h3>
+                <p data-i18n="exp.d3">Fundación Valle del Lili · Banco de Sangre</p>
+              </div>
+            </li>
+            <li class="recorrido__item">
+              <span class="recorrido__ano">2024 · 25</span>
+              <div>
+                <h3 data-i18n="exp.t4">Visuales 3D para pasarela</h3>
+                <p data-i18n="exp.d4">Distrito Moda Cali · dos colecciones</p>
+              </div>
+            </li>
+            <li class="recorrido__item">
+              <span class="recorrido__ano">2022 — 25</span>
+              <div>
+                <h3 data-i18n="exp.t5">Coordinadora RadioMedia USB</h3>
+                <p data-i18n="exp.d5">Grupo de Artes Mediales · Universidad de San Buenaventura Cali</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="carpeta__pie">
+            <p class="mini" data-i18n="exp.hago">Hago</p>
+            <ul class="pastillas pastillas--blancas">
+              <li data-i18n="exp.h1">Identidad visual</li><li data-i18n="exp.h2">Contenido para redes</li><li data-i18n="exp.h3">Motion y video</li>
+              <li data-i18n="exp.h4">Modelado 3D</li><li data-i18n="exp.h5">Diseño editorial</li><li data-i18n="exp.h6">IA creativa</li>
+            </ul>
+            <p class="carpeta__idiomas" data-i18n-html="exp.idiomas">Español · nativo &nbsp;/&nbsp; Inglés · B1</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS: índice editorial en columnas ============
+         Título con letras espaciadas, columnas verticales con imagen,
+         número grande, nombre y año. Se arma desde js/main.js (PROYECTOS). -->
+    <section class="seccion" id="proyectos" aria-labelledby="tituloProyectos">
+      <div class="contenedor indice revelar">
+        <h2 class="indice__titulo" id="tituloProyectos">
+          <span class="sr-only" data-i18n="proy.titulo">Proyectos</span>
+          <span class="indice__letras" id="letrasProyectos" aria-hidden="true"></span>
+        </h2>
+        <div class="filtros" role="group" aria-label="Filtrar proyectos" data-i18n-attr="aria-label:proy.filtrar" id="filtros"></div>
+        <ol class="indice__lista" id="galeria"></ol>
+      </div>
+    </section>
+    <!-- ============ CONTACTO ============ -->
+    <section class="seccion" id="contacto">
+      <div class="contenedor contacto revelar">
+        <div class="contacto__lema">
+          <h2>
+            <span class="contacto__bold" data-i18n="contacto.a">¿Creamos algo</span>
+            <span class="script script--contacto" data-i18n="contacto.b">juntos?</span>
+          </h2>
+        </div>
+
+        <a class="contacto__correo" href="mailto:kapango.03@gmail.com">kapango.03@gmail.com <span aria-hidden="true">↗</span></a>
+
+        <ul class="contacto__datos">
+          <li><span class="mini" data-i18n="contacto.ubicacion">Ubicación</span>Cali, Colombia</li>
+          <li><span class="mini" data-i18n="contacto.modalidad">Modalidad</span><span data-i18n="contacto.modalidadV">Remoto, híbrido o presencial</span></li>
+          <li><span class="mini" data-i18n="contacto.area">Área</span><span data-i18n="contacto.areaV">Diseño gráfico y multimedia</span></li>
+        </ul>
+
+        <ul class="contacto__enlaces">
+          <li><a href="https://www.linkedin.com/in/kapango" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="#" class="enlace-behance" target="_blank" rel="noopener">Behance ↗</a></li>
+        </ul>
+
+        <div class="nota nota--contacto" aria-hidden="true">
+          <p data-i18n-html="contacto.nota">¡Gracias por pasar<br>por aquí! ✿</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="marquesina marquesina--contorno" style="--vel: 55s" aria-hidden="true">
+      <div class="marquesina__pista"><div class="marquesina__grupo"><span>Karina Pantoja</span><svg class="marquesina__astro"><use href="#destello"/></svg><span class="script" data-i18n="pie.fluye">Diseño que fluye</span><svg class="marquesina__astro"><use href="#destello"/></svg></div></div>
+    </div>
+    <div class="pie__barra">
+      <svg class="pie__k" aria-hidden="true"><use href="#isotipo"/></svg>
+      <p>© <span id="anio"></span> Karina Pantoja González</p>
+      <a href="#inicio" class="pie__arriba" aria-label="Volver arriba" data-i18n-attr="aria-label:pie.arriba">↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ PROYECTO ABIERTO ============ -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo" hidden>
+    <div class="modal__fondo" data-cerrar></div>
+    <div class="modal__caja">
+      <button class="modal__cerrar" data-cerrar aria-label="Cerrar" data-i18n-attr="aria-label:modal.cerrar">✕</button>
+      <div class="carrusel">
+        <div class="carrusel__pista" id="carruselPista"></div>
+        <div class="carrusel__controles">
+          <button class="carrusel__flecha" id="carruselAnt" aria-label="Imagen anterior" data-i18n-attr="aria-label:modal.ant">←</button>
+          <span class="carrusel__contador" id="carruselContador"></span>
+          <button class="carrusel__flecha" id="carruselSig" aria-label="Imagen siguiente" data-i18n-attr="aria-label:modal.sig">→</button>
+        </div>
+      </div>
+      <div class="modal__info">
+        <p class="modal__categoria" id="modalCategoria"></p>
+        <h3 id="modalTitulo"></h3>
+        <p class="modal__cliente" id="modalCliente"></p>
+        <p id="modalDescripcion"></p>
+        <p class="modal__herramientas" id="modalHerramientas"></p>
+        <div class="modal__videos" id="modalVideos"></div>
+        <div class="modal__enlaces" id="modalEnlaces"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
